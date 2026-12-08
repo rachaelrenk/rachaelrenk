@@ -1,7 +1,7 @@
 ### Hi! I'm Rachael 👋 :rainbow:
 Ambassador of joy and the professional formerly known as "technical writer". 
 
-Other descriptors: context engineer, information architect, systems builder, content strategist, and user advocate.
+Descriptors: context engineer, information architect, systems builder, content strategist, user advocate, and writer.
 <!--
 **rachaelrenk/rachaelrenk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -18,7 +18,8 @@ Here are some ideas to get you started:
 -->
 
 - Currently building a self-improving documentation software factory for [Warp.dev](https://warp.dev) (check out the [docs](https://docs.warp.dev)). 
-- Formerly ran enterprise documentation initiatives for the GitHub Docs. Doctocat from 2022-2025. 
+- Formerly ran enterprise documentation initiatives for the GitHub Docs as senior technical writer and Doctocat (2022-2025).
+- Other hats I've worn since 2013: proposal manager (software), content analyst (regulatory/ financial), information developer (hardware), adjunct instructor, and trainer.
 - Ask me about **cat glamour portraiture** and **content operating systems**. 
 - Pronouns: **she/her/dude** 🤠
 - Website and portfolio: **[rachaelrenk.github.io](https://rachaelrenk.github.io)**
